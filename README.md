@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="https://i.ibb.co/tM1Y82PV/1439340153981112663.webp" alt="1439340153981112663" border="0"></a> do you want to draw/doodle me some FUNHOUSEMIRROR ships? [click me](https://funhousemirror.straw.page/) 
+<img src="https://i.ibb.co/tM1Y82PV/1439340153981112663.webp" alt="1439340153981112663" border="0"></a> 
 
 <p align="center">
 <img src="https://i.ibb.co/zHxht7sw/1439340153981112663.webp" alt="1439340153981112663" border="0"> future looey and glisten 1st edition plush haver <img src="https://i.ibb.co/N6Rf3j38/1439340153981112663.webp" alt="1439340153981112663" border="0">
