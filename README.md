@@ -7,7 +7,7 @@
      Hi my name is Stenzy/Stenz, I am also a heavy glisten fictionkin/flect/copinglink (19y/o || dc; seedlly)
 
   <p align="center">
-  before you interact <img src="https://i.ibb.co/99ZZs7YB/IMG-8825.webp" alt="IMG 8825" border="0"></a> 
+  hello every bunny <img src="https://i.ibb.co/99ZZs7YB/IMG-8825.webp" alt="IMG 8825" border="0"></a> 
   
   
   
