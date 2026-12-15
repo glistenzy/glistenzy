@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  if i find you distasteful, i MAY ghost you <a href="https://imgbb.com/"><img src="https://i.ibb.co/cSnJyKs7/1439340153981112663.webp" alt="1439340153981112663" border="0"></a>
+  if i find you distasteful, i MAY ghost you </a>
 </p>
 
 <div align="center">
