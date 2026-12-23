@@ -1,6 +1,6 @@
 # Stenzy
 <p align="center">
-<a href="https://ibb.co/fdQQ8Zyt"><img src="https://i.ibb.co/0yQQB16Z/pony-town-Looey-wip-semi-afk-stand-shadow-padded-toy2-4x.png" alt="pony-town-Looey-wip-semi-afk-stand-shadow-padded-toy2-4x" border="0"></a>
+<a href="https://ibb.co/spxhG7Vj"><img src="https://i.ibb.co/SDY28S3N/glisten-x-looey-commissioned.png" alt="glisten-x-looey-commissioned" border="0"></a>
   
 <p align="center">
   <img src="https://i.ibb.co/mVPVyTnF/IMG-8825.webp" alt="IMG 8825" border="0"></a> 
