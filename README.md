@@ -22,6 +22,6 @@
 
 <div align="center">
 
-byI and dni in my pronouns page ; pls avoid saving any of the images i put here because most of them are commissioned or gift art or trade art of my glisten sona) !! 
+byi and dni in my pronouns page ; pls avoid saving any of the images i put here because most of them are commissioned or gift art or trade art of my glisten sona) !! 
 <p align="center">
 
