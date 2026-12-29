@@ -13,7 +13,7 @@
   
 <div align="center">
   
-  i joined PT to make new DW friends ^^''. FEEL free to join my [glisten emoji server](https://discord.gg/F8q62Awpkm) 
+  i joined PT to make new DW friends ^^''. FEEL free to join my [glisten server](https://discord.gg/F8q62Awpkm) 
 </p>
 
 <p align="center">
